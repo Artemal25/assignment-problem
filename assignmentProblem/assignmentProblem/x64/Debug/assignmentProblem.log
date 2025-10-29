@@ -1,0 +1,3 @@
+﻿  assignmentProblem.cpp
+C:\Users\Владелец\source\repos\assignmentProblem\assignmentProblem\assignmentProblem.cpp(11,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+  assignmentProblem.vcxproj -> C:\Users\Владелец\source\repos\assignmentProblem\x64\Debug\assignmentProblem.exe
